@@ -205,6 +205,7 @@ def _clear_process_config(monkeypatch: pytest.MonkeyPatch) -> None:
         "GITHUB_MODELS_TOKEN",
         "HOST",
         "PORT",
+        "LOG_LEVEL",
         "FCC_OPEN_BROWSER",
         "VOICE_NOTE_ENABLED",
         "WHISPER_DEVICE",
